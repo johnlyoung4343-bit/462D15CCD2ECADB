@@ -1,1 +1,3 @@
-files: []
+files:
+  - source: crowdin.yml
+    translation: 462D15CCD2ECADB
